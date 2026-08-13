@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz sobre Flamengo</title>
+    <meta name="description" content="Quiz sobre o Clube de Regatas do Flamengo, sobre a história do time e seus jogadores.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <div class="listras"></div>
+
+    <div class="progresso-fixo">
+        <div class="progresso-conteudo">
+            <span class="progresso-texto"><span id="prog-atual">0</span>/9 respondidas</span>
+            <div class="progresso-barra"><span id="prog-barra"></span></div>
+        </div>
+    </div>
+
+    <header>
+        <span class="eyebrow">Clube de Regatas do Flamengo</span>
+        <h1>Quiz do <span>Mengão</span></h1>
+        <p>Teste seus conhecimentos sobre a história do time mais querido do Brasil, seus jogadores e conquistas.</p>
+    </header>
+
+    <main>
+        <section class="card intro">
+            <h2>Sobre esse quiz</h2>
+            <p>Este quiz foi criado para testar seus conhecimentos sobre o <b>Clube de Regatas do Flamengo</b>, incluindo sua história, jogadores e conquistas.</p>
+            <p>Você irá encontrar diferentes tipos de perguntas sobre o mais querido do Brasil <abbr title="Clube de Regatas do Flamengo">CRF</abbr>.</p>
+            <p>Boa sorte!</p>
+        </section>
+
+        <form id="quiz-form" novalidate>
+
+            <!-- Pergunta 1 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="1">1</span>
+                    <h2 style="margin:0">Qual o ano de fundação do Flamengo?</h2>
+                </div>
+                <div class="opcoes">
+                    <div class="opcao"><input type="radio" value="1880" id="p1a" name="pergunta1"><label for="p1a">1880</label></div>
+                    <div class="opcao"><input type="radio" value="1860" id="p1b" name="pergunta1"><label for="p1b">1860</label></div>
+                    <div class="opcao"><input type="radio" value="1895" id="p1c" name="pergunta1"><label for="p1c">1895</label></div>
+                    <div class="opcao"><input type="radio" value="1890" id="p1d" name="pergunta1"><label for="p1d">1890</label></div>
+                    <div class="opcao"><input type="radio" value="1900" id="p1e" name="pergunta1"><label for="p1e">1900</label></div>
+                </div>
+            </section>
+
+            <!-- Pergunta 2 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="2">2</span>
+                    <h2 style="margin:0">Qual o maior artilheiro da história do Flamengo?</h2>
+                </div>
+                <div class="opcoes">
+                    <div class="opcao"><input type="radio" value="Zico" id="p2a" name="pergunta2"><label for="p2a">Zico</label></div>
+                    <div class="opcao"><input type="radio" value="Romário" id="p2b" name="pergunta2"><label for="p2b">Romário</label></div>
+                    <div class="opcao"><input type="radio" value="Gabriel Barbosa" id="p2c" name="pergunta2"><label for="p2c">Gabriel Barbosa</label></div>
+                    <div class="opcao"><input type="radio" value="Júnior" id="p2d" name="pergunta2"><label for="p2d">Júnior</label></div>
+                    <div class="opcao"><input type="radio" value="Adriano" id="p2e" name="pergunta2"><label for="p2e">Adriano</label></div>
+                </div>
+            </section>
+
+            <!-- Pergunta 3 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="3">3</span>
+                    <h2 style="margin:0">Qual o nome do técnico do Flamengo multi campeão do ano de 2025?</h2>
+                </div>
+                <input type="text" id="p3" name="pergunta3" placeholder="Digite sua resposta aqui">
+            </section>
+
+            <!-- Pergunta 4 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="4">4</span>
+                    <h2 style="margin:0">Escreva uma senha de acordo com o Flamengo</h2>
+                </div>
+                <div class="senha-wrap">
+                    <input type="password" id="p4" name="pergunta4" placeholder="Digite sua senha aqui...">
+                    <button type="button" class="toggle-senha" id="toggle-senha">MOSTRAR</button>
+                </div>
+                <div class="forca-senha"><span id="forca-barra"></span></div>
+                <p class="dica" id="forca-texto">Dica: use algo como "mengão81" ou "urubu1895".</p>
+            </section>
+
+            <!-- Pergunta 5 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="5">5</span>
+                    <h2 style="margin:0">Qual a data do Título Mundial do Flamengo?</h2>
+                </div>
+                <input type="date" id="p5" name="pergunta5">
+            </section>
+
+            <!-- Pergunta 6 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="6">6</span>
+                    <h2 style="margin:0">Quais são as cores do Flamengo?</h2>
+                </div>
+                <div class="opcoes">
+                    <div class="opcao"><input type="checkbox" id="p6a" name="pergunta6" value="Vermelho"><label for="p6a">Vermelho</label></div>
+                    <div class="opcao"><input type="checkbox" id="p6b" name="pergunta6" value="Azul"><label for="p6b">Azul</label></div>
+                    <div class="opcao"><input type="checkbox" id="p6c" name="pergunta6" value="Preto"><label for="p6c">Preto</label></div>
+                    <div class="opcao"><input type="checkbox" id="p6d" name="pergunta6" value="Branco"><label for="p6d">Branco</label></div>
+                </div>
+            </section>
+
+            <!-- Pergunta 7 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="7">7</span>
+                    <h2 style="margin:0">Anexe um arquivo relacionado ao Flamengo</h2>
+                </div>
+                <label class="arquivo-label" for="p7">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#b7403b" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a5.5 5.5 0 01-7.78-7.78l9.19-9.19a3.5 3.5 0 014.95 4.95l-9.2 9.19a1.5 1.5 0 01-2.12-2.12l8.49-8.48"/></svg>
+                    <span>
+                        <span class="arquivo-btn">Escolher arquivo</span><br>
+                        <span class="arquivo-nome" id="p7-nome">Nenhum arquivo selecionado</span>
+                    </span>
+                </label>
+                <input type="file" id="p7" name="pergunta7">
+            </section>
+
+            <!-- Pergunta 8 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="8">8</span>
+                    <h2 style="margin:0">Em qual Estado o Clube de Regatas do Flamengo está localizado?</h2>
+                </div>
+                <select id="p8" name="pergunta8">
+                    <option value="" disabled selected>Selecione um estado</option>
+                    <option value="AC">Acre</option>
+                    <option value="AL">Alagoas</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="DF">Distrito Federal</option>
+                    <option value="ES">Espírito Santo</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="PA">Pará</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PR">Paraná</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="SE">Sergipe</option>
+                    <option value="TO">Tocantins</option>
+                </select>
+            </section>
+
+            <!-- Pergunta 9 -->
+            <section class="card">
+                <div class="enunciado">
+                    <span class="pergunta-numero" data-num="9">9</span>
+                    <h2 style="margin:0">Qual o nome do jogador abaixo?</h2>
+                </div>
+                <figure>
+                    <img src="./assets/arrascaeta.jpg" alt="Jogador do Flamengo, uruguaio, camisa 10"
+                         onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'img-fallback',innerHTML:'&#128247; <span>Adicione a foto em ./assets/arrascaeta.jpg</span>'}))">
+                    <figcaption>Jogador do Flamengo, uruguaio, camisa 10</figcaption>
+                </figure>
+                <input type="text" id="p9" name="pergunta9" placeholder="Digite sua resposta aqui">
+            </section>
+
+            <!-- Tabela de pontuação -->
+            <section class="card">
+                <h2>Tabela de pontuação</h2>
+                <table id="tabela-pontos">
+                    <thead>
+                        <tr>
+                            <th>Acertos</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-min="0" data-max="2"><td>0-2</td><td>Tá mal!</td></tr>
+                        <tr data-min="3" data-max="5"><td>3-5</td><td>Tá mediano!</td></tr>
+                        <tr data-min="6" data-max="8"><td>6-8</td><td>Mandou bem!</td></tr>
+                        <tr data-min="9" data-max="9"><td>9</td><td>Sabe muitooooo!</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <div class="barra-envio">
+                <button type="submit" id="verificar">Verificar respostas</button>
+            </div>
+        </form>
+
+        <!-- Resultado -->
+        <section id="resultado">
+            <div class="resultado-hero">
+                <div class="placar"><span id="placar-numero">0</span>/9</div>
+                <div class="resultado-frase" id="resultado-frase"></div>
+            </div>
+            <div class="card" id="revisao"></div>
+        </section>
+    </main>
+
+    <footer>Feito por um torcedor do Mengão. Boa sorte no quiz! 🔴⚫</footer>
+
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>
